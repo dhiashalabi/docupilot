@@ -270,4 +270,4 @@ After the stack is up:
 
 ## License
 
-Internal project — license TBD.
+[MIT](LICENSE)
